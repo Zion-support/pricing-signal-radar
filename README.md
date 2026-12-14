@@ -1,5 +1,13 @@
 # Pricing Signal Radar
 
+## Published time calculator
+
+Time the verification of a price change for an equivalent package. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/pricing-signal-radar/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/pricing-signal-radar.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/pricing-signal-radar.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/pricing-signal-radar.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/pricing-signal-radar.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-pricing-signal-radar)
+
+## Project concept
+
 **Pricing Signal Radar** tracks competitor pricing moves and market signals, then recommends price actions. Part of the [Zion App Network](https://github.com/Zion-support/zion-app-network) by [Zion Tech Group](https://ziontechgroup.com/).
 
 - 🌐 Live page: https://ziontechgroup.com/pricing-signal-radar/
@@ -8,7 +16,7 @@
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://github.com/Zion-support/zion-app-network
 
-## What it does
+### Intended use
 Signals: competitor price changes, packaging shifts, discount patterns, win/loss price feedback.
 
 Key capabilities:
